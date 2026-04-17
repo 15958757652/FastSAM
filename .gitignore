@@ -1,0 +1,9 @@
+*.Zone.Identifier
+__pycache__/
+*.pyc
+realsense-ros/
+*.zip
+wget-log*
+output/
+.vscode/
+.DS_Store

@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: fastsam
+Version: 0.1.1
+Home-page: https://github.com/CASIA-IVA-Lab/FastSAM
+License-File: LICENSE
+License-File: LICENSE:Zone.Identifier
+Requires-Dist: matplotlib>=3.2.2
+Requires-Dist: opencv-python>=4.6.0
+Requires-Dist: Pillow>=7.1.2
+Requires-Dist: PyYAML>=5.3.1
+Requires-Dist: requests>=2.23.0
+Requires-Dist: scipy>=1.4.1
+Requires-Dist: torch>=1.7.0
+Requires-Dist: torchvision>=0.8.1
+Requires-Dist: tqdm>=4.64.0
+Requires-Dist: pandas>=1.1.4
+Requires-Dist: seaborn>=0.11.0
+Requires-Dist: gradio==3.35.2
+Requires-Dist: CLIP @ git+https://github.com/openai/CLIP.git@a1d071733d7111c9c014f024669f959182114e33#egg=CLIP
+Dynamic: home-page
+Dynamic: license-file
+Dynamic: requires-dist
